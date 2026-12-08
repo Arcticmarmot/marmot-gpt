@@ -1,0 +1,37 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Build and cache
+build/
+dist/
+.pytest_cache/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+
+# Training logs
+logs/
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
